@@ -13,7 +13,7 @@ app = Flask(__name__)
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 DB_PATH = PROJECT_ROOT / "data" / "chess_insights.db"
-STOCKFISH_PATH = "/Users/isaackaczor/Downloads/stockfish/stockfish-macos-m1-apple-silicon"
+STOCKFISH_PATH = "/Users/isaackaczor/claude-projects/chess-insights/engines/stockfish/stockfish-macos-m1-apple-silicon"
 ANALYSIS_DEPTH = 15
 
 COEFF = 250 / math.log(6)

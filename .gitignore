@@ -54,3 +54,6 @@ COMMANDS.md
 .claude/
 logs/
 *.log
+
+# Local chess engines (stockfish 17.1 binary + source, maia weights), not committed
+engines/

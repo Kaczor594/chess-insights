@@ -10,7 +10,7 @@ import yaml
 @dataclass
 class StockfishConfig:
     """Stockfish engine configuration."""
-    path: str = "/Users/isaackaczor/Downloads/stockfish/stockfish-macos-m1-apple-silicon"
+    path: str = "/Users/isaackaczor/claude-projects/chess-insights/engines/stockfish/stockfish-macos-m1-apple-silicon"
     default_depth: int = 15
     threads: int = 4
     hash_mb: int = 256
